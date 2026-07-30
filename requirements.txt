@@ -1,0 +1,8 @@
+streamlit
+pandas
+mysql-connector-python
+langchain
+langchain-community
+ollama
+sqlalchemy
+faker
